@@ -44,7 +44,7 @@ function Menu({setPage, menu}) {
     } else if(menu === "special") {
         menuItems = <CardList id="special" items={special} title="스페셜메뉴" kicker="SPECIAL" description={["국 델몬트쥬스 김 제공"]} />
     } else if(menu === "alchan") {
-        menuItems = <CardList id="alchan" items={full} title="알찬메뉴" kicker="VALUE SET" description={["김 제공"]} />
+        menuItems = <CardList id="alchan" items={full} title="알찬메뉴" kicker="VALUE SET" description={[]} />
     } else if(menu === "silsok") {
         menuItems = <CardList id="silsok" items={silsok} title="실속메뉴" kicker="EVERYDAY" />
     } else if(menu === "japanese") {
