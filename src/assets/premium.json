@@ -16,12 +16,12 @@
     },
     {
         "name": "송이갈비",
-        "price": ["39,500원"],
+        "price": ["44,000원"],
         "img": "shroomgalbi.png"
     },
     {
         "name": "송이불고기",
-        "price": ["39,000원"],
+        "price": ["41,000원"],
         "img": "shroombulgogi.png"
     },
     {
@@ -57,7 +57,19 @@
     {
         "name": "맞춤형 명품도시락 F (갈비도시락)",
         "type": "box",
-        "price": ["33,000원~"],
+        "price": ["36,000원~"],
         "img": "galbi-2.png"
+    },
+    {
+        "name": "맞춤형 명품도시락 G (찹스테이크)",
+        "type": "box",
+        "price": ["39,000원~"],
+        "img": "steakbox.png"
+    },
+    {
+        "name": "맞춤형 명품도시락 H (비건)",
+        "type": "box",
+        "price": ["38,000원~"],
+        "img": "veganbox.png"
     }
 ]

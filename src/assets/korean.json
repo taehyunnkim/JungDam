@@ -42,6 +42,12 @@
         "img": "danpum-c.png"
     },
     {
+        "name": "비건 (콩불고기)",
+        "type": "1",
+        "price": ["14,000원"],
+        "img": "vegan.png"
+    },
+    {
         "name": "칠기(찬합)도시락A",
         "type": "2",
         "price": ["35,000원~"],
